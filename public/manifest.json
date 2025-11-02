@@ -1,0 +1,40 @@
+{
+  "name": "CatchCup",
+  "short_name": "CatchCup",
+  "description": "CatchCup — Smart Web Capture & Snapshot App",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "orientation": "portrait",
+  "lang": "fr",
+  "icons": [
+    {
+      "src": "/icons/favicon-32.webp",
+      "sizes": "32x32",
+      "type": "image/webp"
+    },
+    {
+      "src": "/icons/icon-160.webp",
+      "sizes": "160x160",
+      "type": "image/webp"
+    },
+    {
+      "src": "/icons/icon-320.webp",
+      "sizes": "320x320",
+      "type": "image/webp"
+    },
+    {
+      "src": "/icons/icon-512.webp",
+      "sizes": "512x512",
+      "type": "image/webp"
+    },
+    {
+      "src": "/icons/icon-1024.webp",
+      "sizes": "1024x1024",
+      "type": "image/webp",
+      "purpose": "maskable any"
+    }
+  ]
+}

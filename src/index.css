@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 🎨 Styles globaux */
+body {
+  @apply bg-[#F7F4EF] text-[#333] font-sans;
+}

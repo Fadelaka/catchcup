@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CatchCup</title>
+
+    <!-- 🔹 Favicon optimisé -->
+    <link rel="icon" type="image/webp" href="/icons/favicon-32.webp" />
+
+    <!-- 🔹 Manifest PWA -->
+    <link rel="manifest" href="/manifest.json" />
+
+    <!-- 🔹 iOS/Android splash icon -->
+    <link rel="apple-touch-icon" href="/icons/icon-512.webp" />
+  </head>
+
+  <body class="bg-beige flex flex-col items-center justify-center min-h-screen">
+    <!-- 🔹 Logo CatchCup optimisé (affiché à l’écran) -->
+    <img 
+      src="/icons/icon-160.webp"
+      srcset="/icons/icon-160.webp 1x, /icons/icon-320.webp 2x"
+      width="160"
+      height="160"
+      alt="CatchCup Icon"
+      decoding="async"
+      fetchpriority="high"
+      class="mb-4"
+    />
+
+    <!-- Conteneur de l’application React -->
+    <div id="root"></div>
+
+    <!-- Script principal -->
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
